@@ -1,289 +1,267 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Monetary Metals - Unlock Your Wealth</title>
-  <!-- Google Fonts for a modern look -->
-  <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Is Monetary Metals? Independent Guide to Gold Leasing &amp; Risks</title>
+  <meta name="description" content="Understand Monetary Metals &amp; Co., how its gold and silver leases and bonds work, key costs and risks, IRA considerations, and questions to ask before investing.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Monetary Metals: An Independent Introduction">
+  <meta property="og:description" content="How Monetary Metals works, who it may suit, what risks to weigh, and where to read the detailed Bear Lake Gold review.">
+  <meta property="og:locale" content="en_US">
+  <!-- Add a self-referencing canonical URL only after the live site's preferred URL is confirmed. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What is Monetary Metals? An independent introduction",
+    "description": "An introductory guide to the Monetary Metals gold and silver financing marketplace, including leases, bonds, risks, eligibility, retirement account considerations and buyer questions.",
+    "inLanguage": "en-US",
+    "dateModified": "2026-12-28",
+    "about": {
+      "@type": "Organization",
+      "name": "Monetary Metals & Co.",
+      "url": "https://www.monetary-metals.com/",
+      "sameAs": "https://www.sec.gov/edgar/browse/?CIK=0001669364"
+    },
+    "citation": [
+      "https://www.monetary-metals.com/about-us/newsroom/monetary-metals-raises-10-5-million-in-latest-equity-financing/",
+      "https://www.monetary-metals.com/faq/",
+      "https://www.monetary-metals.com/insights/articles/leasing-vs-leasing-gold-for-a-return/",
+      "https://www.monetary-metals.com/insights/articles/is-gold-leasing-right-for-you/",
+      "https://www.sec.gov/Archives/edgar/data/1669364/0001096906-24-001339-index.htm",
+      "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/private-placements-under-regulation-d-updated-investor-bulletin",
+      "https://www.monetary-metals.com/about-us/newsroom/streamex-corp-and-monetary-metals-co-expand-partnership-to-unlock-gold-yield-in-iras/",
+      "https://www.monetary-metals.com/self-directed-ira/",
+      "https://www.monetary-metals.com/about-us/newsroom/monetary-metals-statement-regarding-agabullion/"
+    ]
+  }
+  </script>
   <style>
-    /* Global Styles */
-    * {
-      box-sizing: border-box;
+    :root {
+      color-scheme: light;
+      --ink: #202e2a; --muted: #4f6059; --paper: #fbfaf6; --white: #fff;
+      --forest: #183c32; --deep: #102e26; --gold: #b78a3d; --line: #d9e0da; --soft: #eef2ec;
+      --risk: #f7f0df; --link: #1d634d;
     }
-    
-    body, html {
-      margin: 0;
-      padding: 0;
-      font-family: 'Roboto', sans-serif;
-      background: #f5f5f5;
-      color: #333;
-      scroll-behavior: smooth;
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; font-size: 17px; }
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid #a86706; outline-offset: 5px; border-radius: 2px; }
+    .skip { position: absolute; left: 1rem; top: -10rem; padding: .7rem 1rem; background: white; z-index: 10; }
+    .skip:focus { top: 1rem; }
+    .wrap { width: min(1100px, calc(100% - 44px)); margin-inline: auto; }
+    .top { background: var(--deep); color: white; }
+    .nav { min-height: 75px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-block: 16px; }
+    .wordmark { color: white; text-decoration: none; font-weight: 700; letter-spacing: .01em; }
+    .wordmark small { display: block; font-size: .72rem; color: #d0dcd5; font-weight: 400; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 8px 22px; list-style: none; padding: 0; margin: 0; }
+    nav a { color: #eef4f0; font-size: .88rem; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .hero { background: var(--forest); color: white; padding-block: clamp(42px, 6vw, 82px) 46px; border-bottom: 4px solid var(--gold); }
+    .hero-layout { display: grid; grid-template-columns: 1.7fr 1fr; gap: 48px; align-items: center; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; line-height: 1.13; margin: 0 0 .6em; }
+    h1 { font-size: clamp(2.3rem, 5vw, 3.65rem); max-width: 15ch; }
+    h2 { font-size: clamp(1.7rem, 3vw, 2.25rem); }
+    h3 { font-size: 1.12rem; line-height: 1.4; margin: 0 0 .5em; }
+    p { margin: 0 0 1em; }
+    p:last-child { margin-bottom: 0; }
+    .intro { max-width: 66ch; font-size: 1.12rem; color: #eaf1eb; }
+    .updated { font-size: .82rem; color: #d0ddd4; margin-bottom: 1.1rem; }
+    .quick { background: #f9f6ed; color: var(--ink); border-radius: 5px; padding: 24px; }
+    .quick h2 { font-family: inherit; font-size: .95rem; font-weight: 750; margin-bottom: 15px; }
+    dl { margin: 0; }
+    .quick dl div { display: grid; grid-template-columns: 90px 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid #ded8c8; }
+    dt { font-size: .82rem; font-weight: 700; color: var(--muted); } dd { font-size: .9rem; margin: 0; }
+    .disclosure { background: var(--soft); font-size: .87rem; padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .reading { max-width: 840px; }
+    .section { padding: 38px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 16px; }
+    .section > p { max-width: 77ch; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+    .card { padding: 21px; border: 1px solid var(--line); border-radius: 5px; background: var(--white); }
+    .card p, .card li { font-size: .95rem; }
+    ul, ol { padding-left: 1.35rem; margin: .6em 0; }
+    li { margin-bottom: .45em; }
+    li:last-child { margin-bottom: 0; }
+    .risk { background: var(--risk); border-color: #ded0b1; }
+    .example { margin-top: 16px; border-left: 4px solid var(--gold); padding: 13px 17px; background: #f4f0e7; font-size: .94rem; }
+    .qa { border-top: 1px solid var(--line); padding: 16px 0; }
+    .qa:last-child { padding-bottom: 0; }
+    .qa p { margin-bottom: 0; }
+    .cta { background: var(--forest); color: white; border-radius: 5px; padding: 28px; margin-top: 22px; }
+    .cta h3 { font-family: Georgia, serif; font-size: 1.5rem; font-weight: 500; }
+    .cta p { color: #eaf1eb; }
+    .button { display: inline-block; margin-top: 5px; padding: 12px 20px; border-radius: 4px; color: var(--deep); background: #f4e4c5; font-weight: 750; text-decoration: none; }
+    .button:hover { background: #fff1d5; text-decoration: underline; }
+    .source-note { font-size: .92rem; color: var(--muted); }
+    .sources { font-size: .9rem; }
+    sup { font-size: .7em; margin-left: 2px; }
+    sup a { text-decoration: none; font-weight: 600; }
+    .footer { background: var(--deep); color: #d9e5de; padding: 26px 0; font-size: .85rem; }
+    .footer a { color: #f4e4c5; }
+    @media (max-width: 760px) {
+      .wrap { width: calc(100% - 32px); }
+      .hero-layout, .cards { grid-template-columns: 1fr; gap: 20px; }
+      .hero { padding-top: 35px; }
+      .nav { gap: 12px; }
+      .section { padding: 29px 0; }
+      .quick { padding: 17px; }
     }
-    
-    /* Navigation Bar */
-    .navbar {
-      background: #222;
-      color: #f5f5f5;
-      padding: 15px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      position: fixed;
-      width: 100%;
-      top: 0;
-      z-index: 1000;
-    }
-    .navbar .logo a {
-      color: #fff;
-      text-decoration: none;
-      font-size: 1.4rem;
-      font-weight: bold;
-    }
-    .navbar .menu a {
-      color: #fff;
-      text-decoration: none;
-      margin-left: 20px;
-      font-weight: 500;
-    }
-    .navbar .menu a:hover {
-      text-decoration: underline;
-    }
-    
-    /* Header / Hero Section */
-    header {
-      background: url('https://via.placeholder.com/1920x600') no-repeat center center/cover;
-      height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 0 20px;
-      position: relative;
-      color: #fff;
-    }
-    header::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      left: 0;
-      background: rgba(0, 0, 0, 0.4);
-    }
-    header .header-content {
-      position: relative;
-      z-index: 1;
-    }
-    header h1 {
-      font-size: 3rem;
-      margin-bottom: 20px;
-    }
-    header p {
-      font-size: 1.2rem;
-      max-width: 600px;
-      margin: 0 auto;
-      line-height: 1.5;
-    }
-    
-    /* Section Styles */
-    .section {
-      padding: 80px 20px;
-    }
-    .section:nth-child(even) {
-      background: #eaeaea;
-    }
-    .section h2 {
-      text-align: center;
-      margin-bottom: 20px;
-      font-size: 2rem;
-    }
-    .section p {
-      max-width: 800px;
-      margin: 0 auto 20px;
-      line-height: 1.6;
-      text-align: center;
-    }
-    
-    /* Grid for Insights Cards */
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 40px;
-      padding-top: 20px;
-    }
-    .card {
-      background: #fff;
-      padding: 20px;
-      border-radius: 8px;
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-      transition: transform 0.3s ease;
-    }
-    .card:hover {
-      transform: translateY(-5px);
-    }
-    .card h3 {
-      margin-top: 0;
-    }
-    
-    /* Contact Form */
-    form {
-      max-width: 600px;
-      margin: 0 auto;
-      text-align: left;
-    }
-    form input[type="text"],
-    form input[type="email"],
-    form textarea {
-      width: 100%;
-      padding: 10px;
-      margin-bottom: 15px;
-      border: 1px solid #ccc;
-      border-radius: 4px;
-      font-size: 1rem;
-    }
-    form button {
-      padding: 10px 20px;
-      border: none;
-      background: #222;
-      color: #fff;
-      border-radius: 4px;
-      cursor: pointer;
-      font-size: 1rem;
-    }
-    
-    /* Footer */
-    footer {
-      background: #222;
-      color: #f5f5f5;
-      text-align: center;
-      padding: 20px;
-    }
-    
-    /* Responsive Adjustments */
-    @media (max-width: 768px) {
-      header h1 {
-        font-size: 2.5rem;
-      }
-      .navbar {
-        flex-direction: column;
-      }
-      .navbar .menu a {
-        margin: 5px 0;
-      }
-    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
-<body>
-  <!-- Navigation -->
-  <nav class="navbar">
-    <div class="logo">
-      <a href="#">Monetary Metals</a>
+<body id="top">
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="top">
+    <div class="wrap nav">
+      <a class="wordmark" href="#top">Monetary Metals Guide<small>Independent introduction · Not the official company website</small></a>
+      <nav aria-label="Page navigation">
+        <ul>
+          <li><a href="#about">Company</a></li>
+          <li><a href="#insights">Benefits &amp; risks</a></li>
+          <li><a href="#questions">Buyer questions</a></li>
+          <li><a href="#resources">Detailed review</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="menu">
-      <a href="#about">About</a>
-      <a href="#insights">Insights</a>
-      <a href="#resources">Resources</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <header>
-    <div class="header-content">
-      <h1>Unlocking the Value of Monetary Metals</h1>
-      <p>Explore how precious metals like gold and silver have shaped economies, served as a safe-haven in turbulent times, and continue to provide dynamic investment avenues.</p>
+  </div>
+  <header class="hero">
+    <div class="wrap hero-layout">
+      <div>
+        <p class="updated">Information checked December 28, 2026</p>
+        <h1>What is Monetary Metals?</h1>
+        <p class="intro">Monetary Metals &amp; Co. is a precious metals financing company. Its marketplace connects owners of gold and silver with businesses that use those metals commercially, offering investors the opportunity to earn additional ounces through leases or bonds rather than rely solely on changes in the metal's price.</p>
+      </div>
+      <aside class="quick" aria-label="Company at a glance">
+        <h2>Monetary Metals at a glance</h2>
+        <dl>
+          <div><dt>Founded</dt><dd>2012, by Keith Weiner</dd></div>
+          <div><dt>Based in</dt><dd>Scottsdale, Arizona, United States</dd></div>
+          <div><dt>Products</dt><dd>Gold and silver leases; metal-denominated bonds</dd></div>
+          <div><dt>Key risks</dt><dd>Loss of metal, price fluctuations, limited access while deployed</dd></div>
+          <div><dt>Official site</dt><dd><a href="https://www.monetary-metals.com/">monetary-metals.com</a></dd></div>
+        </dl>
+      </aside>
     </div>
   </header>
-
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2>About Monetary Metals</h2>
-      <p>
-        Monetary metals have been an essential cornerstone of economic stability for centuries. Their rarity, durability, and intrinsic value have made them not only symbols of wealth but also a trusted alternative in times of monetary uncertainty. Drawing on insights from diverse expert sources, our content explores both historical perspectives and modern applications of these timeless assets.
-      </p>
-    </div>
-  </section>
-
-  <!-- Insights Section -->
-  <section id="insights" class="section">
-    <div class="container">
-      <h2>Market Insights & Trends</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Historical Significance</h3>
-          <p>
-            Throughout history, monetary metals have been at the heart of trade and commerce. Their use as a basis for currency underscores the role they have played in cultivating reliable economic systems.
-          </p>
+  <aside class="disclosure" aria-label="Editorial and commercial disclosure">
+    <div class="wrap"><strong>Disclosure:</strong> This guide is a referral resource for Bear Lake Gold, an affiliate-supported precious metals publisher. It is independent of, and is not operated by, Monetary Metals. Bear Lake Gold may earn compensation from transactions or inquiries generated through links on its site. This creates a potential commercial incentive. The information here is educational, not a personalized investment recommendation.</div>
+  </aside>
+  <main id="main" class="wrap reading">
+    <article>
+      <section class="section" id="about">
+        <h2>What does Monetary Metals actually do?</h2>
+        <p>Founded by Keith Weiner in 2012, Monetary Metals operates a marketplace designed to finance companies that need gold or silver to run their businesses, including refiners and jewelry manufacturers. Instead of simply storing bullion, investors can choose to make metal available for use by these businesses in return for an agreed yield.<sup><a href="#source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#source-2" aria-label="Source 2">[2]</a></sup></p>
+        <div class="cards">
+          <div class="card">
+            <h3>Gold and silver leases</h3>
+            <p>Under its lease structure, Monetary Metals says clients retain legal title while a qualified business uses their metal for a specified period. Payments are generally made in the corresponding metal. The contractual terms determine the rate, term, payment schedule, and recovery rights.<sup><a href="#source-2" aria-label="Source 2">[2]</a></sup><sup><a href="#source-3" aria-label="Source 3">[3]</a></sup></p>
+          </div>
+          <div class="card">
+            <h3>Metal-denominated bonds</h3>
+            <p>Bonds are debt securities, not the same as leases of owned metal. Investors take the risk that an issuer cannot repay interest or principal. Monetary Metals says its gold bond offerings require accredited investors; check the eligibility and offering documents for each issue.<sup><a href="#source-2" aria-label="Source 2">[2]</a></sup><sup><a href="#source-6" aria-label="Source 6">[6]</a></sup></p>
+          </div>
         </div>
-        <div class="card">
-          <h3>Modern Investment</h3>
-          <p>
-            In today's uncertain financial landscape, gold and silver offer investors a robust hedge against inflation and market volatility. Our analysis helps you understand current trends and future prospects.
-          </p>
+        <p class="example"><strong>Why the distinction matters:</strong> Earning more ounces does not necessarily mean earning a positive return in dollars. Changes in the price of gold or silver, costs, and any failure to recover metal or payments can reduce or eliminate the investment return.</p>
+        <p style="margin-top:16px">Already comparing providers or considering an account? See the <a href="https://bearlakegold.com/monetary-metals-review/" rel="sponsored">detailed Monetary Metals review at Bear Lake Gold</a> for a closer examination of the costs and alternatives.</p>
+      </section>
+
+      <section class="section" id="insights">
+        <h2>Potential benefits and important risks</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Why investors may consider it</h3>
+            <ul>
+              <li>Potential income in gold or silver, rather than cash.</li>
+              <li>Opportunity to reinvest earned ounces when suitable transactions are available.</li>
+              <li>Exposure to metal prices while participating in a financing arrangement.</li>
+              <li>The company states it does not charge storage or insurance fees on undeployed metal.<sup><a href="#source-2" aria-label="Source 2">[2]</a></sup></li>
+            </ul>
+          </div>
+          <div class="card risk">
+            <h3>What could go wrong?</h3>
+            <ul>
+              <li><strong>Counterparty risk:</strong> A lessee or bond issuer could default, delaying recovery or causing loss.</li>
+              <li><strong>Liquidity risk:</strong> Metal committed to a lease generally cannot be withdrawn before maturity.<sup><a href="#source-4" aria-label="Source 4">[4]</a></sup></li>
+              <li><strong>Market risk:</strong> The dollar value of both metal and yield can fall.</li>
+              <li><strong>Custody and insurance risk:</strong> Legal title and insurance do not necessarily protect against all losses, insolvency, or contractual disputes.</li>
+              <li><strong>Costs:</strong> Storage at no direct charge is not the same as zero total cost; purchase and sale spreads, delivery and other charges may apply.</li>
+            </ul>
+          </div>
         </div>
-        <div class="card">
-          <h3>Global Economic Impact</h3>
-          <p>
-            As economies continue to evolve, monetary metals remain a critical part of investment strategies and national reserves worldwide. Their influence extends from policy-making to individual portfolio management.
-          </p>
+        <p style="margin-top:18px">Neither the lease nor bond arrangement should be treated as a guaranteed return, a bank savings account, or a substitute for immediately accessible cash. Prospective investors should assess each contract and the impact of a potential loss.</p>
+        <p><strong>Company-specific risk example:</strong> In a January 26, 2026 statement, Monetary Metals reported that Turkish authorities had seized some gold leased to AgaBullion amid allegations involving import and export rules. We have not independently confirmed the final recovery outcome. This does not establish wrongdoing by the lessee or a loss across all leases, but highlights the importance of jurisdiction, recovery rights and insurance exclusions.<sup><a href="#source-9" aria-label="Source 9">[9]</a></sup></p>
+      </section>
+
+      <section class="section" id="suitability">
+        <h2>Who might Monetary Metals suit?</h2>
+        <p>The model may be worth investigating for people who already intend to own precious metals for an extended period, want to explore income measured in ounces, and can accept financing risk and restricted access to their holdings.</p>
+        <p>It may be unsuitable for people who need near-term access to their money, want to retain physical possession of all their bullion, or cannot tolerate the risk of losing principal. Traditional bullion ownership and metal-yield arrangements solve different problems.</p>
+      </section>
+
+      <section class="section" id="questions">
+        <h2>Questions to ask before investing</h2>
+        <div class="qa">
+          <h3>1. How much do I need to open an account?</h3>
+          <p>The company's FAQ lists an account opening minimum of 10 troy ounces of gold, 1,000 troy ounces of silver, or the equivalent in U.S. dollars. Confirm the current cash requirement, accepted bullion, and transaction-specific minimums before funding.<sup><a href="#source-2" aria-label="Source 2">[2]</a></sup></p>
         </div>
-      </div>
-    </div>
-  </section>
+        <div class="qa">
+          <h3>2. How much could I earn, and what will it cost?</h3>
+          <p>Ask for the current net yield, payment frequency, allocation rate, purchase and sale spreads, delivery fees, and any charges specific to the account. Historical returns are not forecasts. Request an estimate of total proceeds if you exit, not just a headline yield.</p>
+        </div>
+        <div class="qa">
+          <h3>3. Who owns the metal, and what happens if a company fails?</h3>
+          <p>Request the lease or bond agreement, identify the legal owner and counterparty, and ask how metal is identified, audited, insured and recovered if the company or a financing counterparty becomes insolvent. Ask what insurance excludes, who bears losses, and how defaults or delayed payments have been handled.</p>
+        </div>
+        <div class="qa">
+          <h3>4. Can I withdraw at any time?</h3>
+          <p>Monetary Metals says undeployed metal can be withdrawn or sold, while metal in an active lease is unavailable for withdrawal until the lease ends. Confirm the actual redemption procedure, costs and timing, and whether a bond has any permitted resale or early exit.<sup><a href="#source-2" aria-label="Source 2">[2]</a></sup><sup><a href="#source-4" aria-label="Source 4">[4]</a></sup></p>
+        </div>
+        <div class="qa">
+          <h3>5. Is Monetary Metals regulated or approved by the SEC?</h3>
+          <p>The SEC's EDGAR database contains a Form D filing by Monetary Metals &amp; Co. concerning a 2024 exempt securities offering. A filing is a notice, not proof of regulatory approval, authorization, safety, or financial soundness. Ask which entities are parties to your contract and check their relevant regulatory status independently.<sup><a href="#source-5" aria-label="Source 5">[5]</a></sup><sup><a href="#source-6" aria-label="Source 6">[6]</a></sup></p>
+        </div>
+        <div class="qa">
+          <h3>6. Can I invest through a self-directed IRA?</h3>
+          <p>In November 2026, Monetary Metals and Streamex announced an IRA-related arrangement involving GLDY, a gold-backed tokenized security whose yield is linked to leasing activity. The company's IRA page describes access through an Equity Trust self-directed IRA. This is not direct ownership of conventional IRA bullion. Confirm current availability, eligibility, custody, token redemption, fees, tax treatment, and distribution restrictions with the relevant providers and a qualified adviser.<sup><a href="#source-7" aria-label="Source 7">[7]</a></sup><sup><a href="#source-8" aria-label="Source 8">[8]</a></sup></p>
+        </div>
+      </section>
 
-  <!-- Resources Section -->
-  <section id="resources" class="section">
-    <div class="container">
-      <h2>Resource Library</h2>
-      <p>
-        Our resources compile current research, articles, and expert reviews that delve into the complexities of monetary metals. Whether you are an investor or simply intrigued by the history and influence of these assets, our resource hub is designed to enlighten.
-      </p>
-      <p>
-        To read a deeper analysis, visit our in-depth guide at 
-        <a href="https://bearlakegold.com/monetary-metals-review/" target="_blank" rel="noopener">
-          Monetary Metals Review
-        </a>.
-      </p>
-    </div>
-  </section>
+      <section class="section" id="resources">
+        <h2>Where to research Monetary Metals further</h2>
+        <p>This introduction is designed to help you understand the business model before assessing an investment. If you are considering funding an account, compare the lease, bond, and IRA structures in detail and review the alternatives rather than relying on quoted yields alone.</p>
+        <div class="cta" id="contact">
+          <h3>Read Bear Lake Gold's detailed Monetary Metals review</h3>
+          <p>Explore its analysis of account costs, eligibility, gold-yield arrangements, retirement account considerations, and alternatives to help you prepare questions before making a decision.</p>
+          <a class="button" href="https://bearlakegold.com/monetary-metals-review/" rel="sponsored">Read the full Monetary Metals review</a>
+        </div>
+        <p class="source-note" style="margin-top:14px">For account-specific figures, contracts, or service questions, use <a href="https://www.monetary-metals.com/">Monetary Metals' official website</a>. This page does not open accounts, collect investment inquiries, or accept funds.</p>
+      </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <div class="container">
-      <h2>Get in Touch</h2>
-      <p>
-        Do you have questions about investing in precious metals or want to learn more about how they shape modern economies? Reach out and let us help you navigate this dynamic landscape.
-      </p>
-      <form>
-        <input type="text" placeholder="Your Name" required />
-        <input type="email" placeholder="Your Email" required />
-        <textarea placeholder="Your Message" rows="5" required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
+      <section class="section" id="sources">
+        <h2>Sources and editorial limitations</h2>
+        <p class="source-note">Company facts and product descriptions have been checked against Monetary Metals' public materials and the SEC filing listed below. Company descriptions and stated policies are not an independent audit of assets, insurance, financial statements, or performance. No account has been opened or product tested for this introduction. Terms and offerings may change.</p>
+        <ol class="sources">
+          <li id="source-1"><a href="https://www.monetary-metals.com/about-us/newsroom/monetary-metals-raises-10-5-million-in-latest-equity-financing/">Monetary Metals company announcement, September 22, 2026</a> (founding and business model).</li>
+          <li id="source-2"><a href="https://www.monetary-metals.com/faq/">Monetary Metals frequently asked questions</a> (account minimums, payments and withdrawals).</li>
+          <li id="source-3"><a href="https://www.monetary-metals.com/insights/articles/leasing-vs-leasing-gold-for-a-return/">Monetary Metals explanation of gold leasing structures</a>.</li>
+          <li id="source-4"><a href="https://www.monetary-metals.com/insights/articles/is-gold-leasing-right-for-you/">Monetary Metals' suitability and liquidity discussion</a>.</li>
+          <li id="source-5"><a href="https://www.sec.gov/Archives/edgar/data/1669364/0001096906-24-001339-index.htm">SEC EDGAR: Monetary Metals &amp; Co. 2024 Form D filing</a>.</li>
+          <li id="source-6"><a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/private-placements-under-regulation-d-updated-investor-bulletin">SEC Investor.gov: Private placements under Regulation D</a> (risks and limits of Form D).</li>
+          <li id="source-7"><a href="https://www.monetary-metals.com/about-us/newsroom/streamex-corp-and-monetary-metals-co-expand-partnership-to-unlock-gold-yield-in-iras/">Streamex and Monetary Metals partnership announcement, November 19, 2026</a>.</li>
+          <li id="source-8"><a href="https://www.monetary-metals.com/self-directed-ira/">Monetary Metals self-directed IRA information</a>.</li>
+          <li id="source-9"><a href="https://www.monetary-metals.com/about-us/newsroom/monetary-metals-statement-regarding-agabullion/">Monetary Metals statement regarding AgaBullion, January 26, 2026</a>.</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>Monetary Metals Guide</strong> · An independent introduction, not the official Monetary Metals website.</p>
+      <p>Educational information only. Not financial, legal, or tax advice. Precious metals and financing investments can lose value. <a href="#top">Back to top</a></p>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 Monetary Metals. All Rights Reserved.</p>
   </footer>
-
-  <!-- Minimal JavaScript: Smooth scroll for internal links -->
-  <script>
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener("click", function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute("href")).scrollIntoView({
-          behavior: "smooth",
-        });
-      });
-    });
-  </script>
 </body>
 </html>
